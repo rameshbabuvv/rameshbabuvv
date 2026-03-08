@@ -11,7 +11,7 @@ from datetime import datetime
 
 SCRAPER_API_KEY = "a28eb4b7db1a8cdcae8d1f44877b9ab1"
 BOT_TOKEN = "8205918303:AAFTCVxTPxjPhuxEE5B6KDNAI3KhvbQ4CAI"
-CHAT_ID = -1003635854626
+CHAT_ID = -1003524370012
 AFFILIATE_TAG = "onlinepickz06-21"
 
 CATEGORY_TAG = "📱 Electronics"
